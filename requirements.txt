@@ -1,0 +1,25 @@
+# Retinal Disease Classification — Requirements
+# Python 3.8 – 3.11
+
+# ── Deep Learning ──────────────────────────────
+tensorflow==2.16.2
+
+# ── Data ───────────────────────────────────────
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.5.1
+
+# ── Image Processing ───────────────────────────
+opencv-python==4.10.0.84
+Pillow==10.4.0
+
+# ── Visualisation ──────────────────────────────
+matplotlib==3.8.4
+seaborn==0.13.2
+
+# ── App ────────────────────────────────────────
+streamlit==1.36.0
+
+# ── Utilities ──────────────────────────────────
+tqdm==4.65.0
+kaggle==1.5.16
